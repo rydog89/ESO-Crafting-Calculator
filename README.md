@@ -1,6 +1,16 @@
 # ESO-Crafting-Calculator
 ESO Crafting Calculator 
+
+🌐 **Live Demo:** [https://ysims.github.io/ESO-Crafting-Calculator/](https://ysims.github.io/ESO-Crafting-Calculator/)
+
 A rework of msa-mraz ESO crafting Calculator. All credit for the core logic and orignal UI goes to the orignal creator 'msamraz'. This Project is just an enhancement. I would like to give credit to where it is due. 
+
+## Deployment
+
+This project is automatically deployed to GitHub Pages using GitHub Actions. The deployment workflow:
+- Triggers on pushes to the main/master branch
+- Serves the content from the `src/` folder
+- Can be manually triggered from the Actions tab
 
 **Summary of main improvements (v1.62 26/06/2025):**
 
